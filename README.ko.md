@@ -15,10 +15,10 @@ English: [README.md](README.md)
 | RAM / 플래시 | 512MB DDR4 / 128MB SPI-NAND | 동일 |
 | Wi-Fi | MediaTek MT7992, 2.4GHz 4x4 + 5GHz 5x5 | 동일 |
 | WAN | 2.5G 1포트 (SoC 내장 PHY) | 동일 |
-| LAN | 2.5G 4포트 (Realtek RTL8372N) | 1G 4포트 (1~4번, MT7988 내장 스위치) + 2.5G 4포트 (5~8번, Realtek RTL8372N) |
+| LAN | 2.5G 4포트 (Realtek RTL8372N) | 1G 4포트 (1 ~ 4번, MT7988 내장 스위치) + 2.5G 4포트 (5 ~ 8번, Realtek RTL8372N) |
 | USB | USB 3.0 1포트 | 동일 |
 
-두 모델은 같은 기판을 씁니다. LAN 포트 이름은 케이스에 인쇄된 번호를 따릅니다(BE7200M은 `lan1`~`lan4`, BE7208M은 `lan1`~`lan8`).
+두 모델은 같은 기판을 씁니다. LAN 포트 이름은 케이스에 인쇄된 번호를 따릅니다(BE7200M은 `lan1` ~ `lan4`, BE7208M은 `lan1` ~ `lan8`).
 
 ## 지원 상태
 
