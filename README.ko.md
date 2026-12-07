@@ -1,4 +1,4 @@
-# ipTIME BE7200M / BE7208M용 OpenWrt
+# OpenWrt for ipTIME BE7200M / BE7208M
 
 **ipTIME BE7200M**과 **ipTIME BE7208M** Wi-Fi 7 공유기(MediaTek MT7988D)를 위한 비공식 OpenWrt 빌드입니다.
 
